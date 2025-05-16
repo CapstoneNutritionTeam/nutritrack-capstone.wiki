@@ -1,14 +1,4 @@
-## 1. GitHub vs Web Hosting
-
-* **GitHub is for code hosting and version control.**
-* It **does not host your web app** for live users.
-* Use **Render.com** (free tier available) for deploying your Flask app.
-
----
-
-## 2. Creating a Professional GitHub Project
-
-### Repository Setup
+## 1. Repository Setup
 
 Go to GitHub → Click **New Repository** → Fill in:
 
