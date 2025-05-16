@@ -38,16 +38,7 @@ venv.bak/
 
 ### Why Choose the MIT License?
 
-* A license defines how others can legally use your code.
 * MIT is a permissive open-source license — anyone can use, modify, and distribute it.
-
----
-
-## 3. Inviting Collaborators
-
-1. Go to your GitHub repository.
-2. Click **Settings** → **Collaborators**.
-3. Add teammates by their GitHub usernames.
 
 ---
 
