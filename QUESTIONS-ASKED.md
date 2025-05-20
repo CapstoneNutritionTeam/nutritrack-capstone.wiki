@@ -38,3 +38,6 @@ Finally:
 Eventually we will have all branches open for changes so you’d use:  
 `git add .` or `git pull origin`  
 instead of specific files or branches.
+
+---
+#WHAT IF YOU MAKE A MISTAKE AND IT PULL REQUEST COMMIT UNNECESSARY STUFF - Do this
