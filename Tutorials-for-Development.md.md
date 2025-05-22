@@ -1,10 +1,5 @@
-Got it! Here's your entire content combined properly into one neat, well-formatted Markdown document, fully integrated and ready to use as a `.md` file:
 
-````markdown
 # Nutrition Calculator Project Documentation
-
----
-
 ## Flask Python Learning Resources
 - [Flask Tutorial Series by Corey Schafer](https://www.youtube.com/watch?v=mqhxxeeTbu0&list=PLzMcBGfZo4-n4vJJybUVV3Un_NFS5EOgX)
 - [Flask Web Development Tutorials](https://www.youtube.com/watch?v=F7AK-WzpYdY&list=PLMOobVGrchXN5tKYdyx-d2OwwgxJuqDVH)
