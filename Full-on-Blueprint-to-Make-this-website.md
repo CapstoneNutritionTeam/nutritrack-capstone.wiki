@@ -16,8 +16,6 @@
 - Integrate **Pytest** to automatically run unit tests on every push and pull request.
 - This ensures code reliability and prevents bugs from being merged into the main branch.
 - CI can be expanded to include:
-  - Code formatting checks using tools like **black** or **flake8**.
-  - Security analysis using tools like **bandit**.
   - Test coverage reporting using **pytest-cov** or **coverage.py**.
 
 ## 📋 Documentation & Project Management
