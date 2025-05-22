@@ -1,6 +1,6 @@
-# 🧩 Capstone Project: DevOps, CI/CD, and Project Setup Summary
+# Capstone Project: DevOps, CI/CD, and Project Setup Summary
 
-## 📦 DevOps Approach
+## DevOps Approach
 
 - Use **GitHub** as the idea repository and version control system.
 - Backend will be developed using **Flask (Python)**.
@@ -10,7 +10,7 @@
 - This ensures a consistent development environment across all contributors, reducing setup time and dependency conflicts.
 - If a teammate is unable to run containers, they can fall back on using Python's **`venv`** (virtual environment) to isolate dependencies locally.
 
-## ⚙️ CI/CD Pipeline Plan
+## CI/CD Pipeline Plan
 
 - Use **GitHub Actions** to automate continuous integration and testing workflows.
 - Integrate **Pytest** to automatically run unit tests on every push and pull request.
@@ -18,7 +18,7 @@
 - CI can be expanded to include:
   - Test coverage reporting using **pytest-cov** or **coverage.py**.
 
-## 📋 Documentation & Project Management
+## Documentation & Project Management
 
 - Use **Trello** to manage project tasks using Agile Scrum principles:
   - Organize work into columns (**To Do**, **In Progress**, **Done**).
