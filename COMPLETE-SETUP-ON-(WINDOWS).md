@@ -1,8 +1,3 @@
-
-Certainly! Here’s your complete `.md` guide with the **NOTE** section added at the end, explaining the unreliability of Docker Desktop and how to use Docker CLI from PowerShell instead.
-
----
-
 # Capstone Project Setup Guide
 
 This guide documents my entire setup process for the capstone project environment on Windows using WSL, Ubuntu, Docker, and Visual Studio Code.
