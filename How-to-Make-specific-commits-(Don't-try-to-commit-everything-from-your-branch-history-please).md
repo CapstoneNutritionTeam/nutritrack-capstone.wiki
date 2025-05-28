@@ -74,12 +74,3 @@ git push --force
 * **Force pushing rewrites history**, so coordinate with teammates if others are working on the same branch.
 * Make sure you are on the correct branch before performing these operations.
 * You can preview differences with `git diff origin/main` before committing or pushing.
-
----
-
-That's it! Your branch is now clean, focused, and ready for a precise Pull Request.
-
-```
-
-Let me know if you want me to add anything else!
-```
