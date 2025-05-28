@@ -1,6 +1,3 @@
-Sure! Here's a clean step-by-step `.md` document you can use for your workflow:
-
-````markdown
 # How to Clean Your Git Branch History and Push Only Selected Changes
 
 This guide shows you how to rewrite your branch history locally to keep only the commits you want, then push those changes to GitHub so your PR includes only the files and commits you intend.
