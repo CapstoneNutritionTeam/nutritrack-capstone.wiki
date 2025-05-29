@@ -8,7 +8,7 @@ Here is the content converted to a clean Markdown (`.md`) file format for you:
 ### 1. Install Git for Windows (without using Git Bash)
 
 - Download Git installer here:  
-  [https://git-scm.com/download/win](https://git-scm.com/download/win)
+  [https://git-scm.com/downloads/win#:~:text=Git%20for%20Windows/x64%20Setup.]
 - Run the installer.
 - **Important:**  
   During installation, when prompted for the PATH environment, **choose “Git from the command line and also from 3rd-party software”**.  
