@@ -127,7 +127,7 @@ git config --global user.email "your.email@example.com"
 
 * Download Python from: [https://www.python.org/downloads/windows/#:~:text=3.13.3%20cannot%20be%20used%20on%20Windows%207%20or%20earlier.-,Download%20Windows%20installer%20(64%2Dbit),-Download%20Windows%20installer%20(32%2Dbit)]
 * Run the installer.
-* Make sure to check **“Add Python to PATH”** during installation.
+* Make sure to check **“Add python.exe to PATH”** during installation.
 
 ---
 
