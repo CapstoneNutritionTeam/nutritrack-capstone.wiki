@@ -147,6 +147,7 @@ git config --global user.email "your.email@example.com"
 ---
 
 ### 7. Create and activate a Python virtual environment (venv)
+git clone -b editor/AJprogramming123 --single-branch git@github.com:CapstoneNutritionTeam/nutritrack-capstone.git
 
 * Navigate to your project directory:
 
