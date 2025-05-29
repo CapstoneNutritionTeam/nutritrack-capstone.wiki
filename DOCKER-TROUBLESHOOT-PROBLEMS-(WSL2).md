@@ -1,5 +1,6 @@
 If Docker Desktop GUI freezes or fails to open **after first launch**, but VS Code Dev Containers and the Docker CLI still work, it’s **not a bug — it's by design**. Docker Desktop’s core engine runs inside WSL 2 and can function **without** the GUI or `com.docker.service`.
 
+In the end to stop worrying about it just use 'services.msc' and enforce a automatic 'start' but honestly don't it burns so much resources + Windows OS a bad killer combo instead just wait until you need the 'dev container extension' on Visual Studio Code before touching docker
 ---
 
 ## 🧠 Observed Behavior
