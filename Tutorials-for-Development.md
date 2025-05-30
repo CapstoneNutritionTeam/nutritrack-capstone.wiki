@@ -1,5 +1,7 @@
 
 # Nutrition Calculator Project Documentation
+[Youtube Playlist Link (in recommended order to study)!](https://youtube.com/playlist?list=PL-EBhm-P9wEp1bZ8RodxCFPCJxamknzc-&si=GZy6p0TP4jE34gDu)
+
 ## Flask Python Learning Resources
 - [Flask Tutorial Series by Corey Schafer](https://www.youtube.com/watch?v=mqhxxeeTbu0&list=PLzMcBGfZo4-n4vJJybUVV3Un_NFS5EOgX)
 - [Flask Web Development Tutorials](https://www.youtube.com/watch?v=F7AK-WzpYdY&list=PLMOobVGrchXN5tKYdyx-d2OwwgxJuqDVH)
